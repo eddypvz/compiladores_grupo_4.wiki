@@ -1,1 +1,7 @@
-Welcome to the compiladores_grupo_4 wiki!
+# Documentación oficial de CEMM
+
+## Palabras reservadas
+
+## Ejemplos
+### Declaración de variables
+### Declaración de funciones
