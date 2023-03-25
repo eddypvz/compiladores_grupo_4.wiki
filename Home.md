@@ -2,7 +2,7 @@
 
 ## Palabras reservadas
 
-Ver listado de palabras reservadas
+[Ir a listado de palabras reservadas](https://github.com/eddypvz/compiladores_grupo_4/wiki/Palabras-reservadas)
 
 ## Ejemplos
 ### Declaración de variables
