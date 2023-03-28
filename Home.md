@@ -7,3 +7,4 @@
 ## Ejemplos
 ### Declaración de variables
 ### Declaración de funciones
+## Clicos
