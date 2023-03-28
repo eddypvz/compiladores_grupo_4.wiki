@@ -7,7 +7,7 @@
 ## Ejemplos
 ### Declaración de variables
 ### Declaración de funciones
-## Clicos
+## Ciclos
 [Ir a listado de Ciclos](https://github.com/eddypvz/compiladores_grupo_4/wiki/Ciclos)
 ## Modificadores de acceso
 [Ir a listado de Modificadores de acceso](https://github.com/eddypvz/compiladores_grupo_4/wiki/Modificadores-de-acceso)
