@@ -1,6 +1,6 @@
 El lenguaje de programanción "LEAL-CEMM" Uitiliza los siguientes modificadores de acceso que se utilizan para controlar el acceso a las propiedades y métodos de una clase:
 
-## 1. publica
+## 1. publica:
 
 Las propiedades y métodos declarados como "publica" son accesibles desde cualquier parte del código, ya sea dentro o fuera de la clase.
 
@@ -54,7 +54,7 @@ eco #ejemploHijo->llamarMetodoProtegido(); // salida: Este método es protegido
 
 
 
-## 3. privada
+## 3. privada:
 
 Las propiedades y métodos declarados como privados solo son accesibles dentro de la clase que los define.
 
