@@ -10,3 +10,21 @@ para (#i = 0; #i < 10; #i++) {
     eco #i;
 }
 
+## Ciclo mientras
+
+Este ciclo se utiliza para ejecutar una serie de instrucciones mientras se cumpla una conidición
+
+### Ejemplo ciclo mientras
+
+```shell
+#i = 0;
+mientras (#i < 10) {
+    eco #i;
+    #i++;
+}
+
+## Ciclo hacer-mientras
+
+Es similar al ciclo 
+
+
