@@ -8,4 +8,4 @@
 ### Declaración de variables
 ### Declaración de funciones
 ## Clicos
-[Ir a listado de palabras reservadas](https://github.com/eddypvz/compiladores_grupo_4/wiki/Palabras-reservadas)
+[Ir a listado de Ciclos](https://github.com/eddypvz/compiladores_grupo_4/wiki#clicos)
