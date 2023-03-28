@@ -10,5 +10,5 @@
 ## Ciclos
 [Ir a listado de Ciclos](https://github.com/eddypvz/compiladores_grupo_4/wiki/CICLOS-%22LEAL-CEMM%22)
 ## Modificadores de acceso
-[Ir a listado de Modificadores de acceso](https://github.com/eddypvz/compiladores_grupo_4/wiki/Palabras-reservadas)
+[Ir a listado de Modificadores de acceso](https://github.com/eddypvz/compiladores_grupo_4/wiki/Modificadores-de-acceso-%22LEAL-CEMM%22)
 
