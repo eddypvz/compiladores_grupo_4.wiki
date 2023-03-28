@@ -1,4 +1,4 @@
-El luenguaje de programación de LEAL CEMM admite varios tipos de ciclos (bucles) para controlar la ejecución repetitiva de un conjunto de instrucciones y estos son:
+El luenguaje de programación de "LEAL-CEMM" admite varios tipos de ciclos (bucles) para controlar la ejecución repetitiva de un conjunto de instrucciones y estos son:
 
 ## 1. Ciclo para
 
