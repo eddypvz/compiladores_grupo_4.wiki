@@ -4,7 +4,7 @@ El luenguaje de programación de LEAL CEMM admite varios tipos de ciclos (bucles
 
 Este se utiliza para ejecuar una serie de instrucciones un número determinado de veces, controlando una varible que se incrementa o decrementa en cada iteración.
 
-### Ejemplo de Ciclo For
+### 1. Ejemplo de Ciclo For
 
 ```shell
 para (#i = 0; #i < 10; #i++) {
@@ -12,7 +12,7 @@ para (#i = 0; #i < 10; #i++) {
 }
 ```
 
-## Ciclo mientras
+## 2. Ciclo mientras
 
 Este ciclo se utiliza para ejecutar una serie de instrucciones mientras se cumpla una conidición
 
@@ -26,7 +26,7 @@ mientras (#i < 10) {
 }
 ```
 
-## Ciclo hacer-mientras
+## 3. Ciclo hacer-mientras
 
 Es similar al ciclo mientras, pero se ejecuta al menos una vez antes de verificar la condición.
 
@@ -40,7 +40,7 @@ hacer {
 } mientras (#i < 10);
 ```
 
-## Ciclo ParaCada
+## 4. Ciclo ParaCada
 
 Este ciclo se utiliza para recorrer un array o una colección de elementos y ejecutar una sarie de instrucciones para cada elemento.
 
