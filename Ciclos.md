@@ -6,7 +6,4 @@ Este se utiliza para ejecuar una serie de instrucciones un número determinado d
 ### Ejemplo de Ciclo For
 
 ```shell
-para (#i = 0; #i < 10; #i++) {
-    echo #i;
-}
-
+adasffr
