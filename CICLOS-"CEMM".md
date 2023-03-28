@@ -13,6 +13,7 @@ para (#i = 0; #i < 10; #i++) {
 ```
 
 
+
 ## 2. Ciclo mientras
 
 Este ciclo se utiliza para ejecutar una serie de instrucciones mientras se cumpla una conidición
@@ -28,6 +29,7 @@ mientras (#i < 10) {
 ```
 
 
+
 ## 3. Ciclo hacer-mientras
 
 Es similar al ciclo mientras, pero se ejecuta al menos una vez antes de verificar la condición.
@@ -41,6 +43,7 @@ hacer {
     #i++;
 } mientras (#i < 10);
 ```
+
 
 
 ## 4. Ciclo ParaCada
