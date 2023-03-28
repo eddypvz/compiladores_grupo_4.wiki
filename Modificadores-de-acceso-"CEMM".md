@@ -1,6 +1,6 @@
 CEMM Uitiliza los siguientes modificadores de acceso que se utilizan para controlar el acceso a las propiedades y métodos de una clase:
 
-## publica
+## 1. publica
 
 Las propiedades y métodos declarados como "publica" son accesibles desde cualquier parte del código, ya sea dentro o fuera de la clase.
 
@@ -10,7 +10,7 @@ Las propiedades y métodos declarados como "publica" son accesibles desde cualqu
 clase Ejemplo {
   publica #propiedad_publica = "Esta propiedad es pública";
   
-  publica funcion metodo_publico() {
+  funcion publica metodo_publico() {
     regrese "Este método es público";
   }
 }
@@ -22,7 +22,7 @@ eco #ejemplo->metodo_publico(); // salida: Este método es público
 
 
 
-## protegido:
+## 2. protegido:
 
 Las propiedades y métodos declarados como protegidos solo son accesibles dentro de la clase y por las clases que heredan de ella.
 
@@ -54,7 +54,7 @@ eco #ejemploHijo->llamarMetodoProtegido(); // salida: Este método es protegido
 
 
 
-## Privada
+## 3. privada
 
 Las propiedades y métodos declarados como privados solo son accesibles dentro de la clase que los define.
 
@@ -77,9 +77,9 @@ clase Ejemplo {
   }
 }
 
-$ejemplo = new Ejemplo();
-echo $ejemplo->obtenerPropiedadPrivada(); // error: Acceso no válido a propiedad privada
-echo $ejemplo->llamarMetodoPrivado(); // error: Acceso no válido a método privado
+#ejemplo = nuevo Ejemplo();
+eco #ejemplo->obtenerPropiedadPrivada(); // error: Acceso no válido a propiedad privada
+eco #ejemplo->llamarMetodoPrivado(); // error: Acceso no válido a método privado
 
 
 
