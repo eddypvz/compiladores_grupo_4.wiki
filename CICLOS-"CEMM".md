@@ -4,7 +4,7 @@ El luenguaje de programación de LEAL CEMM admite varios tipos de ciclos (bucles
 
 Este se utiliza para ejecuar una serie de instrucciones un número determinado de veces, controlando una varible que se incrementa o decrementa en cada iteración.
 
-### Ejemplo de Ciclo For
+### Ejemplo de Ciclo para
 
 ```shell
 para (#i = 0; #i < 10; #i++) {
