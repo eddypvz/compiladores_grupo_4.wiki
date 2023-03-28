@@ -9,6 +9,7 @@ Este se utiliza para ejecuar una serie de instrucciones un número determinado d
 para (#i = 0; #i < 10; #i++) {
     eco #i;
 }
+```
 
 ## Ciclo mientras
 
@@ -22,6 +23,7 @@ mientras (#i < 10) {
     eco #i;
     #i++;
 }
+```
 
 ## Ciclo hacer-mientras
 
