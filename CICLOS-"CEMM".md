@@ -51,6 +51,6 @@ Este ciclo se utiliza para recorrer un array o una colección de elementos y eje
 ParaCada (#formacion como #valor) {
     eco #valor;
 }
-
+```
 
 
