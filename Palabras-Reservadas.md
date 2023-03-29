@@ -30,6 +30,12 @@ LEAL CEMBM ofrece una sintaxis alternativa para algunas de sus estructuras de co
 ## 7. Final
 introduce la nueva palabra clave final, que impide que las clases hijas sobrescriban un método, antecediendo su definición con final. Si la propia clase se define como final, entonces no se podrá heredar de ella.
 
+## 8. Funcion 
+Cualquier código LEAL CEMBM válido puede aparecer dentro de una función, incluso otras funciones y definiciones de clases.
+Los nombres de las funciones siguen las mismas reglas que las demás etiquetas de LEAL CEMBM. Un nombre de función válido comienza con una letra o guión bajo, seguido de cualquier número de letras, números o guiones bajos.
+
+##9. 
+
 
 
 
