@@ -8,7 +8,7 @@
 
 [Ir a listado de palabras reservadas](https://github.com/eddypvz/compiladores_grupo_4/wiki/Palabras-reservadas)
 
-## OPERADORES 
+## Operadores 
 
 [Ir a listado de Operadores](https://github.com/eddypvz/compiladores_grupo_4/wiki/3.-Operadores-de-%22Leal-CEMM%22)
                             
