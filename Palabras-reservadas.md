@@ -15,16 +15,16 @@ __clon(): evitar
 
 Una vez que la clonación ha finalizado, se llamará al método __clon() del nuevo objeto (si el método __clon() estuviera definido), para permitirle realizar los cambios necesarios sobre sus propiedades.
 
-5. **morir**
+4. **Morir**
 morir — Equivalente a salida
 Este constructor de lenguaje es equivalente a salida().
 
-6.**vacia**
+5.**Vacia**
 vacia — Determina si una variable está vacía.
 Determina si una variable es considerada vacía. Una variable se considera vacía si no existe o si su valor es igual a falso. vacia() no genera una advertencia si la variable no existe.
 
 
-7. ** InterruptorFinal**
+6. **InterruptorFInal**
 LEAL CEMBM ofrece una sintaxis alternativa para algunas de sus estructuras de control, a saber: sí, mientras, Para, ParaCada, y Cambiar. En cada caso, la forma básica de la sintaxis alternativa es cambiar la llave de apertura por dos puntos (:) y la llave de cierre por FinalSí;, FinalMientras;, FinalPara;, FinalParaCada;, o FinalCambiar;, respectivamente.
 
 
