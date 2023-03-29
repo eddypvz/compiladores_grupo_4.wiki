@@ -1,22 +1,5 @@
 # Documentación oficial de CEMM
 
-## Declaración de variables
-[Ir a listado de declaración de variables](https://github.com/eddypvz/compiladores_grupo_4/wiki/DECLARACI%C3%93N-DE-VARIABLES)
+Esta Wiki contiene la documentación oficial del lenguaje de programación CEMM, creado como proyecto final para el curso de compiladores.
 
-
-## Palabras reservadas
-
-[Ir a listado de palabras reservadas](https://github.com/eddypvz/compiladores_grupo_4/wiki/Palabras-reservadas)
-
-## Operadores 
-
-[Ir a listado de Operadores](https://github.com/eddypvz/compiladores_grupo_4/wiki/3.-Operadores-de-%22Leal-CEMM%22)
-                            
-## Sentencias de Control
-[Ir a listado de sentencias de Control](https://github.com/eddypvz/compiladores_grupo_4/wiki/4.-Sentencias-de-Control)
-
-## Ciclos
-[Ir a listado de Ciclos](https://github.com/eddypvz/compiladores_grupo_4/wiki/CICLOS-%22LEAL-CEMM%22)
-## Modificadores de acceso
-[Ir a listado de Modificadores de acceso](https://github.com/eddypvz/compiladores_grupo_4/wiki/Modificadores-de-acceso-%22LEAL-CEMM%22)
 
