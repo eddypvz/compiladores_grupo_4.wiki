@@ -1,7 +1,7 @@
 # Documentación oficial de CEMM
 
 ## Declaración de variables
-[Ir a listado de declaración de variables]()
+[Ir a listado de declaración de variables](https://github.com/eddypvz/compiladores_grupo_4/wiki/DECLARACI%C3%93N-DE-VARIABLES)
 
 
 ## Palabras reservadas
