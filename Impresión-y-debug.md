@@ -2,7 +2,7 @@ Para imprimir una variable (sin importar su tipo de dato), es necesario utilizar
 
 ## depr
 
-```ssh
+```text
 *CM* Imprimir una variable para debug o depuración.
 
 #unaVariable = "Hola mundo";
