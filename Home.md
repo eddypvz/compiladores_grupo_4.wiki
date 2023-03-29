@@ -10,7 +10,8 @@
 
 ## OPERADORES 
 
-[Ir a listado de Operadores](https://github.com/eddypvz/compiladores_grupo_4/wiki/OPERADORES-DE-%22LEAL-CEMM%22)
+[Ir a listado de Operadores](https://github.com/eddypvz/compiladores_grupo_4/wiki/3.-Operadores-de-%22Leal-CEMM%22)
+                            
 ## Sentencias de Control
 [Ir a listado de sentencias de Control](https://github.com/eddypvz/compiladores_grupo_4/wiki/lista-de-sentencias)
 
