@@ -6,7 +6,7 @@
 
 ## OPERADORES 
 
-[Ir a listado de Operadores]()
+[Ir a listado de Operadores](https://github.com/eddypvz/compiladores_grupo_4/wiki/OPERADORES-DE-%22LEAL-CEMM%22)
 
 ## Ejemplos
 ### Declaración de variables
