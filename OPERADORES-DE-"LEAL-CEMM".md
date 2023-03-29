@@ -14,7 +14,7 @@ Estos son lo operadores que utiliza el lenguaje de programación de "LEAL-CEMM"
 #resta=numero1 - numero2;
 ```
 # 3. Negación
-##Ejemplo de Negación
+## Ejemplo de Negación
 ```shell
 #numero1= -5;
 ```
