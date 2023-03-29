@@ -1,4 +1,4 @@
-# Clase con métodos internos
+# Ejemplo de código No.1
 
 ```text
 
