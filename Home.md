@@ -6,6 +6,8 @@
 
 ## OPERADORES 
 
+[Ir a listado de Operadores]()
+
 ## Ejemplos
 ### Declaración de variables
 ### Declaración de funciones
