@@ -1,1 +1,6 @@
-Métodos prueba
+clase {
+
+    publica unMetodo() {
+         *CM* Contenido del método   
+    }
+}
