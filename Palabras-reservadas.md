@@ -1,7 +1,7 @@
 ## 1. detenElCompilador
 Detiene la ejecución del compilador. Esto puede ser útil para embeber información en scripts de LEAL CEMBM, como en archivos de instalación.
 
-## 2. Romper
+## 2.Romper
 romper finaliza la ejecución de la estructura Para, ParaCada, mientras, hacer-mientras o Cambiar en curso.
 
 ##3.Clon
