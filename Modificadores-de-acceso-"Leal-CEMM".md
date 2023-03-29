@@ -6,7 +6,7 @@ Las propiedades y métodos declarados como "publica" son accesibles desde cualqu
 
 ### Ejemplo de Método publica
 
-```shell
+```text
 clase Ejemplo {
   publ #propiedad_publico = "Esta propiedad es pública";
   
@@ -28,7 +28,7 @@ Las propiedades y métodos declarados como protegidos solo son accesibles dentro
 
 ### Ejemplo de método Protegido
 
-```shell
+```text
 clase Ejemplo {
   prot #propiedad_protegida = "Esta propiedad es protegida";
   
@@ -60,7 +60,7 @@ Las propiedades y métodos declarados como privados solo son accesibles dentro d
 
 ### Ejemplo de método privada
 
-```shell
+```text
 clase Ejemplo {
   priv #propiedad_privado = "Esta propiedad es privada";
   
