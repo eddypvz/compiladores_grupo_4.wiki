@@ -1,6 +1,6 @@
 Estos son lo operadores que utiliza el lenguaje de programación de "LEAL-CEMM"
 # 1. Suma +
-## Ejemplo
+## Ejemplo de suma
 ### #numero1=5;
 ### #numero2=2;
 ### #suma=numero1 + numero2;
