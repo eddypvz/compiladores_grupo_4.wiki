@@ -27,6 +27,10 @@ Determina si una variable es considerada vacía. Una variable se considera vací
 ## 6.InterruptorFInal
 LEAL CEMBM ofrece una sintaxis alternativa para algunas de sus estructuras de control, a saber: sí, mientras, Para, ParaCada, y Cambiar. En cada caso, la forma básica de la sintaxis alternativa es cambiar la llave de apertura por dos puntos (:) y la llave de cierre por FinalSí;, FinalMientras;, FinalPara;, FinalParaCada;, o FinalCambiar;, respectivamente.
 
+## 7. Final
+introduce la nueva palabra clave final, que impide que las clases hijas sobrescriban un método, antecediendo su definición con final. Si la propia clase se define como final, entonces no se podrá heredar de ella.
+
+
 
 
 
