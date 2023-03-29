@@ -15,8 +15,6 @@
 ## Sentencias de Control
 [Ir a listado de sentencias de Control](https://github.com/eddypvz/compiladores_grupo_4/wiki/4.-Sentencias-de-Control)
 
-## Ejemplos
-
 ## Ciclos
 [Ir a listado de Ciclos](https://github.com/eddypvz/compiladores_grupo_4/wiki/CICLOS-%22LEAL-CEMM%22)
 ## Modificadores de acceso
