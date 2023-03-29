@@ -1,0 +1,1 @@
+El lenguaje de programación de LEAL-CEMM declara las varaibles de la siguiente manera:
