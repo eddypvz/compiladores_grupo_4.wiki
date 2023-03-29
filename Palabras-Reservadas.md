@@ -40,7 +40,18 @@ Los archivos son incluidos con base en la ruta de acceso dada o, si ninguna es d
 Si una ruta es definida — ya sea absoluta (comenzando con una letra de unidad o \ en Windows o / en sistemas Unix/Linux) o relativa al directorio actual (comenzando con . o ..) — el incluir_camino será ignorado por completo. Por ejemplo, si un nombre de archivo comienza con ../, el interprete buscará en el directorio padre para encontrar el archivo solicitado
 Para más información sobre como LEAL CEMBM maneja la inclusión de archivos y la ruta de accesos para incluir, ver la documentación de incluir_camino.
 
-##10. 
+##10. estaEstablecido
+estaEstablecido — Determina si una variable está definida y no es nulo
+Si una variable ha sido removida con desarmar(), esta ya no estará definida. estaEstablecido() devolverá falso si prueba una variable que ha sido definida como nulo. También tenga en cuenta que un byte nulo ("\0") no es equivalente a la constante nulo de LEAL CEMBM.
+Si son pasados varios parámetros, entonces estaEstablecido() devolverá true únicamente si todos los parámetros están definidos. La evaluación se realiza de izquierda a derecha y se detiene tan pronto como se encuentre una variable no definida.
+
+## 11. requerir
+requerir  es idéntico a incluir excepto que en caso de fallo producirá un error fatal de nivel E_COMPILE_ERROR. En otras palabras, éste detiene el script mientras que incluir sólo emitirá una advertencia (E_WARNING) lo cual permite continuar el script
+
+#12. tirar
+LEAL CEMBM  tiene un modelo de excepciones similar al de otros lenguajes de programación. Una excepción puede ser lanzada ("tirar"), y atrapada ("atrapada") dentro de LEAL CEMBM. El código puede estar dentro de un bloque intentar para facilitar la captura de excepciones potenciales. Cada bloque intentar debe tener al menos un bloque catch o finally correspondiente.
+El objeto lanzado debe ser una instancia de la clase Exception o una subclase de Exception. Intentar lanzar un objeto que no lo sea resultará en un Error Fatal de LEAL CEMBM.
+
 
 
 
