@@ -8,9 +8,9 @@ Las propiedades y métodos declarados como "publica" son accesibles desde cualqu
 
 ```shell
 clase Ejemplo {
-  publica #propiedad_publica = "Esta propiedad es pública";
+  publ #propiedad_publico = "Esta propiedad es pública";
   
-  funcion publica metodo_publico() {
+  funcion publ metodo_publico() {
     regrese "Este método es público";
   }
 }
@@ -30,19 +30,19 @@ Las propiedades y métodos declarados como protegidos solo son accesibles dentro
 
 ```shell
 clase Ejemplo {
-  protegido #propiedad_protegida = "Esta propiedad es protegida";
+  prot #propiedad_protegida = "Esta propiedad es protegida";
   
-  funcion protegido metodo_protegido() {
+  funcion prot metodo_protegido() {
     regrese "Este método es protegido";
   }
 }
 
 clase EjemploHijo extiende Ejemplo {
-  funcion publica obtenerPropiedadProtegida() {
+  funcion publ obtenerPropiedadProtegida() {
     regrese #esta->propiedad_protegida;
   }
   
-  funcion publica llamarMetodoProtegido() {
+  funcion publ llamarMetodoProtegido() {
     regrese #esta->metodo_protegido();
   }
 }
@@ -62,17 +62,17 @@ Las propiedades y métodos declarados como privados solo son accesibles dentro d
 
 ```shell
 clase Ejemplo {
-  privada #propiedad_privada = "Esta propiedad es privada";
+  priv #propiedad_privado = "Esta propiedad es privada";
   
-  funcion privada metodo_privado() {
+  funcion priv metodo_privado() {
     regrese "Este método es privado";
   }
   
-  funcion privada obtenerPropiedadPrivada() {
+  funcion priv obtenerPropiedadPrivada() {
     regrese #esta->propiedad_privada;
   }
   
-  funcion publica llamarMetodoPrivado() {
+  funcion publ llamarMetodoPrivado() {
     regrese #esta->metodo_privado();
   }
 }
