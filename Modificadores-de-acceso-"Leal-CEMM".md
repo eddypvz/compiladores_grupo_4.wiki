@@ -16,8 +16,8 @@ clase Ejemplo {
 }
 
 #ejemplo = nuevo Ejemplo();
-eco #ejemplo->propiedad_publica; // salida: Esta propiedad es pública
-eco #ejemplo->metodo_publico(); // salida: Este método es público
+mostrar #ejemplo->propiedad_publica; // salida: Esta propiedad es pública
+mostrar #ejemplo->metodo_publico(); // salida: Este método es público
 ```
 
 
@@ -48,8 +48,8 @@ clase EjemploHijo extiende Ejemplo {
 }
 
 #ejemploHijo = nuevo EjemploHijo();
-eco #ejemploHijo->obtenerPropiedadProtegida(); // salida: Esta propiedad es protegida
-eco #ejemploHijo->llamarMetodoProtegido(); // salida: Este método es protegido
+mostrar #ejemploHijo->obtenerPropiedadProtegida(); // salida: Esta propiedad es protegida
+mostrar #ejemploHijo->llamarMetodoProtegido(); // salida: Este método es protegido
 ```
 
 
@@ -78,8 +78,8 @@ clase Ejemplo {
 }
 
 #ejemplo = nuevo Ejemplo();
-eco #ejemplo->obtenerPropiedadPrivada(); // error: Acceso no válido a propiedad privada
-eco #ejemplo->llamarMetodoPrivado(); // error: Acceso no válido a método privado
+mostrar #ejemplo->obtenerPropiedadPrivada(); // error: Acceso no válido a propiedad privada
+mostrar #ejemplo->llamarMetodoPrivado(); // error: Acceso no válido a método privado
 
 
 
