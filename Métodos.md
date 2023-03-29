@@ -1,15 +1,17 @@
+Para declarar un método debe utilizarse un modificador de acceso seguido de la palabra reservada "funcion".
+
 ```shell
 clase {
 
-    publico unMetodo() {
+    publ funcion unMetodo() {
          *CM* Contenido del método   
     }
     
-    protegido unMetodo() {
+    prot funcion unMetodo() {
          *CM* Contenido del método   
     }
 
-    privado unMetodo() {
+    priv funcion unMetodo() {
          *CM* Contenido del método   
     }
 }
