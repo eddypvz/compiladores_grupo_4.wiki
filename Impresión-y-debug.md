@@ -1,0 +1,1 @@
+Impresión de información a consola o a una ventana emergente
