@@ -35,7 +35,7 @@ clase {
         #z = nulo;
 
         *CM* Si la variable está vacía, la llenamos con una cadena.
-         si (vacia(#z)) {
+         cumple (vacia(#z)) {
             #z = "Una prueba";
          }
 
