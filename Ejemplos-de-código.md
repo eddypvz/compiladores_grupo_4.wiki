@@ -3,13 +3,19 @@
 ```text
 
 *CM* Declaramos una clase
-clase {
+clase UnaClaseDePrueba{
+
+    priv #unAtributoPrivado;
+    publ #unAtributoPublico;
 
     *CM* Declaramos un método público
     publ funcion unMetodo() {
 
         *CM* Declaramos una variable con valor cero.
         #i = 0;
+
+        *CM* Accedemos a un atributo
+        @YO->unAtributoPrivado = "Un valor cadena";
 
         *CM* Ciclo mientras (While en lenguajes populares)
         cicloMientrasQue (#i < 10) {
