@@ -40,6 +40,11 @@ clase UnaClaseDePrueba{
         *CM* Declaramos una variable nula.
         #z = nulo;
 
+        *CM* Validamos si la variable es igual a un valor entero.
+        cumple (#z IGUAL 1 O #z == 10) {
+            #z = "Es igual a 1 o 10";
+        }
+
         *CM* Si la variable está vacía, la llenamos con una cadena.
          cumple (vacia(#z)) {
             #z = "Una prueba";
