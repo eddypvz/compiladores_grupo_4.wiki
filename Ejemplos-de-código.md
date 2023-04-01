@@ -38,6 +38,9 @@ clase {
          cumple (vacia(#z)) {
             #z = "Una prueba";
          }
+         noCumple {
+              mostrar "No cumplió"; 
+         }
 
         *CM* Declaramos otras variables
          #a = 1;
