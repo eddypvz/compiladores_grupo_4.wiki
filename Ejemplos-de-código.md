@@ -48,6 +48,18 @@ clase {
          mostrar #a;
          mostrar #z;
 
+         *CM* Declaramos un arreglo
+         #arreglo = [];
+         
+         cicloMientrasQue (#i < 10) {
+
+            *CM* Imprimimos la variable #i
+            #arreglo[] = #i;
+
+            *CM* Aumentamos la variable #i en 1
+            #i++;
+        }
+
         *CM* Detenemos el programa
          morir();
     }
