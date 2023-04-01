@@ -28,13 +28,13 @@ clase UnaClaseDePrueba{
         }
     }
     
-    prot funcion unMetodo() {
+    prot funcion unMetodoDos() {
          *CM* Declaramos una variable y la mostramos en modo debug.
          #unaVariable = "Compiladores 2023";
          depr(#unaVariable);
     }
 
-    priv funcion unMetodo() {
+    priv funcion unMetodoTres() {
          *CM* Declaramos variables y detenemos el programa.
 
         *CM* Declaramos una variable nula.
